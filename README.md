@@ -1,24 +1,19 @@
 # Mythic Ages: Megafauna Bestiary
 
-Official backup repository for Mythic Ages: Megafauna Bestiary.
+Official backup downloads for the RimWorld mod by Veterano.
 
-This repository exists to preserve downloadable releases of the mod outside of Steam.
+## Download a backup
 
-## Steam Workshop
+| Version | When to use it | Download |
+| --- | --- | --- |
+| **1.1.7** | Backup build for RimWorld **1.6 and 1.7**. Includes the original tribal workstations. | [Download ZIP](https://github.com/MA-Veterano/Mythic-Ages-Backups/releases/download/v1.1.7/MythicAges-MegafaunaBestiary_1.1.7.zip) · [Release notes](https://github.com/MA-Veterano/Mythic-Ages-Backups/releases/tag/v1.1.7) |
+| **1.1.5** | Legacy backup for older saves affected by the Gnaut Horn change. | [Download ZIP](https://github.com/MA-Veterano/Mythic-Ages-Backups/raw/refs/heads/main/MythicAges-MegafaunaBestiary_1.1.5.zip) |
 
-The latest version is always available on Steam Workshop.
+For the Workshop edition, visit the [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3537788184). The PNG files are Workshop artwork, not mod downloads.
 
-## Downloads
+## Manual installation
 
-All downloadable versions are available under the **Releases** section.
-
-## Installation
-
-1. Download the desired release.
-2. Extract the archive.
-3. Copy the `MythicAges-MegafaunaBestiary` folder into your RimWorld Mods directory.
-4. Enable the mod in RimWorld.
-
----
-
-Created by Veterano.
+1. Back up your save before switching versions.
+2. Download the ZIP above (not GitHub's “Source code” archive) and extract it.
+3. Move the extracted mod folder, the one containing `About`, into RimWorld's `Mods` folder.
+4. Enable only one copy of Megafauna Bestiary at a time. Keep Harmony and Vanilla Expanded Framework enabled.
